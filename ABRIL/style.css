@@ -1,0 +1,86 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: capitalize;
+    text-decoration: none;}
+ 
+ header {
+        background-color: #d29bdf;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 70vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        }
+.container{
+        max-width: 1180px;
+        margin: 0 auto;
+}
+.menu {
+        position: absolute;
+        top: 10px;
+        left: 0;
+        right: 0;
+        display: flex;
+        align-items:center;
+        justify-content: space-between;
+        z-index: 1000;
+}
+.menu.menu.navbar ul{
+        list-style: none;
+}
+.menu.navbar ul li{
+        position: relative;
+        float: left;
+        list-style: none;
+}
+.menu.navbar ul li{
+        font-size: 18px;
+        padding: 20px;
+        color: #ffff;
+        display: block;
+}
+.header.text {
+        margin-top: -40;
+        text-align: center;
+        width: 700px;
+        color: blue;
+}
+.header.text h1 {
+        color:#ffff;
+        font-size: 45px;
+
+}
+
+header.text p {
+        margin-top: 35px;
+        color: beige;
+}
+.btn-1{
+    display: inline-block;
+    background-color: palevioletred;
+    margin-top: 35px;
+    padding: 15px 25px;
+    border-radius: 25px;
+    color: red;
+}
+.btn-1:hover{
+    background-color: aqua;
+}
+seccion-img{
+    text-align: center;
+    padding: 50px 0;
+}
+seccion-img {
+    margin-top: -200px;
+    width: 500px;
+}
+.services h2{
+    font-size: 45px;
+    margin-bottom: 35px;
+    color: cadetblue}
